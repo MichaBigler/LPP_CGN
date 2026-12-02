@@ -1,0 +1,5 @@
+gurobipy==13.0.2
+numpy
+pandas
+scipy
+matplotlib

@@ -1,0 +1,7 @@
+scenario;left-stop;right-stop;infrastructure_capacity
+1;8;16;*0.6
+1;16;8;*0.6
+2;8;16;*0.3
+2;16;8;*0.3
+3;8;16;0
+3;16;8;0
