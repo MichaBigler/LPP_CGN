@@ -1,0 +1,16 @@
+run_group_id;source;network;scenario_line_data;routing_agg;waiting_time_frequency;gap;time_limit;travel_time_cost_mult;waiting_time_cost_mult;line_operation_cost_mult;first_stage_weight;cost_repl_freq;cost_repl_line;repl_budget;bypass_multiplier;overdemand_threshold;overdemand_multiplier;num_od;train_capacity;infrastructure_capacity;max_frequency;scenario_infra_id;scenario_prob_id;travel_baseline_raw;travel_baseline;WS;RP;EEV_nom;EEV_mean;EVPI;VSS_nom;VSS_mean;procedures_present
+g_000;lintim;SiouxFalls;SiouxFalls;True;False;1e-05;60000;1;2;20;0.75;50;200;-5;10;0.75;2;55;50;10;10;2030;2;14965.070000000002;14965.070000000002;;;;;;;;one
+g_001;lintim;SiouxFalls;SiouxFalls;True;False;1e-05;60000;1;2;20;0.75;50;200;-5;10;0.75;2;55;50;10;10;2030;2;14965.070000000002;14965.070000000002;;25958.588597499856;;;;;;integrated
+g_002;lintim;SiouxFalls;SiouxFalls;True;False;1e-05;60000;1;2;20;0.75;50;200;-5;10;0.75;2;55;50;10;10;2030;2;14965.070000000002;14965.070000000002;;;26037.279174866184;;;;;separated
+g_003;lintim;SiouxFalls;SiouxFalls;True;False;1e-05;60000;1;2;20;0.75;50;200;-5;10;0.75;2;55;50;10;10;2030;2;14965.070000000002;14965.070000000002;25868.53868750013;;;;;;;wait_and_see
+g_004;lintim;SiouxFalls;SiouxFalls;True;False;1e-05;60000;1;2;20;0.75;50;200;-5;10;0.75;2;55;50;10;10;2030;2;14965.070000000002;14965.070000000002;;;;;;;;two_stage_eev
+g_005;lintim;SiouxFalls;SiouxFalls;True;False;1e-05;60000;1;2;20;0.75;50;200;-5;10;0.75;2;55;50;10;10;716;2;14965.070000000002;14965.070000000002;;;;;;;;one
+g_006;lintim;SiouxFalls;SiouxFalls;True;False;1e-05;60000;1;2;20;0.75;50;200;-5;10;0.75;2;55;50;10;10;716;2;14965.070000000002;14965.070000000002;;25888.83787749999;;;;;;integrated
+g_007;lintim;SiouxFalls;SiouxFalls;True;False;1e-05;60000;1;2;20;0.75;50;200;-5;10;0.75;2;55;50;10;10;716;2;14965.070000000002;14965.070000000002;;;25900.386765;;;;;separated
+g_008;lintim;SiouxFalls;SiouxFalls;True;False;1e-05;60000;1;2;20;0.75;50;200;-5;10;0.75;2;55;50;10;10;716;2;14965.070000000002;14965.070000000002;25801.55195749998;;;;;;;wait_and_see
+g_009;lintim;SiouxFalls;SiouxFalls;True;False;1e-05;60000;1;2;20;0.75;50;200;-5;10;0.75;2;55;50;10;10;716;2;14965.070000000002;14965.070000000002;;;;;;;;two_stage_eev
+g_010;lintim;SiouxFalls;SiouxFalls;True;False;1e-05;60000;1;2;20;0.75;50;200;-5;10;0.75;2;55;50;10;10;1428;2;14965.070000000002;14965.070000000002;;;;;;;;one
+g_011;lintim;SiouxFalls;SiouxFalls;True;False;1e-05;60000;1;2;20;0.75;50;200;-5;10;0.75;2;55;50;10;10;1428;2;14965.070000000002;14965.070000000002;;25876.35839999999;;;;;;integrated
+g_012;lintim;SiouxFalls;SiouxFalls;True;False;1e-05;60000;1;2;20;0.75;50;200;-5;10;0.75;2;55;50;10;10;1428;2;14965.070000000002;14965.070000000002;;;25983.254299999997;;;;;separated
+g_013;lintim;SiouxFalls;SiouxFalls;True;False;1e-05;60000;1;2;20;0.75;50;200;-5;10;0.75;2;55;50;10;10;1428;2;14965.070000000002;14965.070000000002;25773.010937499927;;;;;;;wait_and_see
+g_014;lintim;SiouxFalls;SiouxFalls;True;False;1e-05;60000;1;2;20;0.75;50;200;-5;10;0.75;2;55;50;10;10;1428;2;14965.070000000002;14965.070000000002;;;;;;;;two_stage_eev
