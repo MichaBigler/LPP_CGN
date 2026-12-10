@@ -1,0 +1,11 @@
+# Academic Reproducibility Licence
+
+**Authors:** Micha Bigler and Viera Klasovitá
+
+The source code in this repository was developed by the authors named above and is made publicly available for academic reproducibility purposes.
+
+Permission is granted to download and execute the code to reproduce and verify the computational results presented in the accompanying paper. Input data and configuration files may be modified to conduct related computational experiments, subject to any applicable third-party data licences.
+
+Modification or redistribution of the source code, or use beyond the purposes described above, requires prior written permission from the relevant rights holders.
+
+Third-party software and data remain subject to their respective licences and terms.
