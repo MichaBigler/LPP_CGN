@@ -31,3 +31,8 @@ A valid Gurobi licence is required to execute the optimisation models. The exper
 Before execution, the configuration file in the Data folder must be adjusted to specify the desired experiment settings.
 
 For the computational runtime analysis, each instance was solved five times. The corresponding measurements are available in `Results/paper_results/`.
+
+## Licence
+
+The code is provided for academic reproducibility purposes.
+See the [LICENSE](LICENSE) file for the applicable usage conditions.
